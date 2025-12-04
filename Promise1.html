@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: #f2f2f2;
+        }
+
+        .box {
+            background: white;
+            padding: 80px;
+            border-radius: 18px;
+            text-align: center;
+            width: 550px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.15);
+        }
+
+        h2 {
+            font-size: 34px;   
+            margin-bottom: 65px;
+            font-weight: bold;
+        }
+
+        .options {
+            display: flex;
+            justify-content: center;
+            gap: 35px;         
+            margin-bottom: 50px;
+            font-size: 22px;   
+        }
+
+        .options input {
+            width: 20px;
+            height: 20px;      
+        }
+
+        button {
+            padding: 15px 40px;
+            background: #007bff;
+            border: none;
+            color: white;
+            border-radius: 8px;
+            font-size: 22px;    
+            cursor: pointer;
+            font-weight: bold;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+
+        button:hover {
+            background: #005dc7;
+        }
+
+        @media screen and (max-width: 480px) {
+            .box {
+                width: 90%;
+                padding: 30px;
+            }
+
+            h3 {
+                font-size: 28px;
+            }
+
+            .options {
+                flex-direction: column;
+                gap: 20px;
+                font-size: 20px;
+            }
+
+            button {
+                width: 100%;
+                font-size: 20px;
+            }
+        }
+    </style>
+
+</head>
+<body>
+    <div class="box">
+        <h2>Upload Files</h2>
+        <div class="options">
+            <label><input type="checkbox" id="report"> Report</label>
+            <label><input type="checkbox" id="presentation"> Presentation</label>
+            <label><input type="checkbox" id="videoDemo"> Video Demo</label>
+        </div>
+        <p id="upload"></p>
+        <button type="submit" onclick="uploadFiles()">Submit</button>
+    </div>
+    <script src="Promise1.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cab Request Simulation</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #f0f8ff;
+            font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 550px;
+            padding: 80px;
+            background: white;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            margin-bottom: 65px;
+            font-size: 34px;
+            font-weight: bold;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 22px;
+            border: none;
+            background: #4CAF50;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        button:hover {
+            background: #3e8e41;
+        }
+
+        #result {
+            margin-top: 50px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                width: 90%;
+            }
+            h2 {
+                font-size: 22px;
+            }
+            button {
+                font-size: 16px;
+                padding: 8px 15px;
+            }
+            #result {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Cab Request</h2>
+    <button onclick="requestCab()">Request a Cab</button>
+    <div id="result"></div>
+</div>
+
+<script src="Promise2.js"></script>
+</body>
